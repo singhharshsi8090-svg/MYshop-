@@ -1,0 +1,98 @@
+.img {
+  font-family: "Mier Book";
+  max-width: fit-content;
+  margin: 5px 5px;
+  object-fit: overflow;
+
+}
+
+.banner-container {
+  display: flex;
+  width: 100%;
+  overflow: hidden;
+}
+.shop-Buttton{
+  background-color: #f8f9fa;
+  color: black;
+  font-weight: 500;
+  font-size: 18.4px;
+  padding: 10px 20px;
+  border-radius: 8px;
+  box-shadow: black 0px 0px 1px;
+  cursor: pointer;
+  text-decoration: none;
+}
+.shop-now-1 {
+   font-family: "Mier Book";
+  font-size: 33px;
+  
+  color: black;
+  text-decoration: none;
+  padding: 10px 20px;
+  background-color: white;
+  border-radius: 5px;
+  transition: background-color 0.3s ease-in-out;
+  height: 76px;
+  width: 243px;
+  margin-left: -655px;
+  margin-top: 298px;
+  border-radius: 18px;
+}
+.hero-text1{
+
+  font-family: "Normal Pro";
+  margin-left: 939px;
+  margin-bottom: 181px;
+  background-color: white;
+  margin-top: -265px;
+  font-size: 20px;
+  color: white;
+}
+/*Policy css...........*/
+.policy {
+  display: flex;
+  align-items: center;
+  
+  height: 55px;
+  background-color: #f8f9fa;
+  font-weight: 400;
+  font-size: 18.4px;
+  padding: 0 200px;
+  cursor: pointer;
+  border-radius: 8px;
+  box-shadow: black 0px 0px 1px;
+  margin-top: 10px;
+  margin-left: 12px;
+  margin-right: 12px;
+  background-color: white;
+}
+
+.policy-container {
+  background-color: rgb(253, 238, 250);
+  height: 68px;
+
+}
+.Days{
+  margin-left: 16%;
+  margin-right: 1%;
+
+}
+.Cash{
+  margin-right: 1%;
+}
+.Lowest {
+  margin-right: 1%;
+}
+.divider-p1 {
+  width: 1px;
+  height: 20px;
+  background-color: #ccc;
+  margin: 0 70px;
+}
+
+.divider-p2 {
+  width: 1px;
+  height: 20px;
+  background-color: #ccc;
+  margin: 0 70px;
+}

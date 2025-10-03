@@ -1,0 +1,92 @@
+
+.page {
+  background-color: #f0f2f5;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+
+.Signup-page-container{
+overflow: hidden;
+  margin-top: -120px;
+  background-color: white;
+  height: 546px;
+  border-radius: 18px;
+}
+
+.Signup-page-container h1{
+  font-family: "Mier Book";
+  font-size: 30px;
+  font-weight: 700;
+  margin-top: 19px;
+  margin-left: 80px;
+}
+.Signup-page-container-li{
+    list-style: none;
+    font-family: "Mier Book";
+  font-size: 20px;
+  font-weight: 700;
+  margin-top: 19px;
+  margin-left: 80px;
+
+}
+.Signup-page-container p{
+ font-family: "Mier Book";
+  font-size: 25px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 19px;
+  margin-left: 80px;
+}
+
+.country-dropdown{
+margin-top: 29px;
+  display: flex;
+  align-items: center;
+  margin-left: 66px;
+}
+
+
+.country-dropdown select{
+ 
+height: 40px;
+  border-radius: 0px;
+  border: 0px solid;
+  font-size: 20px;
+  padding-left: 10px;
+  font-family: "Mier Book";
+  margin-top: -18px;
+}
+.input-container{
+ margin-top: -20px;
+  display: flex;
+  align-items: center;
+  margin-left: -3px;
+}
+.input-container input{
+ border: 0px solid rgb(255, 255, 255);
+  font-size: 24px;
+  margin-left: 28px;
+  font-family: "Mier Book";
+  margin-top: -18px;
+  border-radius: 2px;
+  width: 217px;
+}
+.Continue-button{
+background-color: #28afc1;
+  margin-top: 111px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-bottom: -17px;
+  margin-left: -391px;
+  width: 354px;
+}
+.Continue-button:hover{
+  background-color: #0b8a99;
+  color: white;
+}

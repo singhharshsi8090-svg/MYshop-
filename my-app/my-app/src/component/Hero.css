@@ -1,0 +1,660 @@
+.hero-container {
+    display: flex;
+
+}
+
+
+.hero-container1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: "Mier Book";
+    margin-right: 22px;
+    margin-top: 16px;
+    background-color: white;
+    margin-left: 60px;
+}
+
+.hero-container1:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease-in-out;
+
+}
+
+.textc_1 {
+    font-family: "Mier Book";
+    font-size: 18px;
+    margin-top: 12px;
+    color: black;
+}
+
+.hero-container2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: "Mier Book";
+    margin-right: 22px;
+    margin-top: 16px;
+    background-color: white;
+}
+
+.hero-container2:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease-in-out;
+
+}
+
+.textc_2 {
+    font-family: "Mier Book";
+    font-size: 18px;
+    margin-top: 12px;
+    color: black;
+}
+
+.hero-container3 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: "Mier Book";
+    margin-right: 22px;
+    margin-top: 16px;
+    background-color: white;
+}
+
+.hero-container3:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease-in-out;
+
+}
+
+.textc_3 {
+    font-family: "Mier Book";
+    font-size: 18px;
+    margin-top: 12px;
+    color: black;
+}
+
+.hero-container4 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: "Mier Book";
+    margin-right: 22px;
+    margin-top: 16px;
+    background-color: white;
+}
+
+.hero-container4:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease-in-out;
+
+}
+
+.textc_4 {
+    font-family: "Mier Book";
+    font-size: 18px;
+    margin-top: 12px;
+    color: black;
+}
+
+.hero-container5 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: "Mier Book";
+    margin-right: 22px;
+    margin-top: 16px;
+    background-color: white;
+
+}
+
+.hero-container5:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease-in-out;
+}
+
+.textc_5 {
+    font-family: "Mier Book";
+    font-size: 18px;
+    margin-top: 12px;
+    color: black;
+}
+
+.hero-container6 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: "Mier Book";
+    margin-right: 22px;
+    margin-top: 16px;
+    background-color: white;
+}
+
+.hero-container6:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease-in-out;
+
+}
+
+.textc_6 {
+    font-family: "Mier Book";
+    font-size: 18px;
+    margin-top: 12px;
+    color: black;
+}
+
+.hero-container7 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: "Mier Book";
+    margin-right: 22px;
+    margin-top: 16px;
+    background-color: white;
+}
+
+.hero-container7:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease-in-out;
+
+}
+
+.textc_7 {
+    font-family: "Mier Book";
+    font-size: 18px;
+    margin-top: 12px;
+    color: black;
+}
+
+.hero-container8 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: "Mier Book";
+    margin-right: 22px;
+    margin-top: 16px;
+    background-color: white;
+}
+
+.hero-container8:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease-in-out;
+
+}
+
+.textc_8 {
+    font-family: "Mier Book";
+    font-size: 18px;
+    margin-top: 12px;
+    color: black;
+}
+
+.hero-container2B {
+    width: 100%;
+    margin-top: 5px;
+}
+
+.img_2B {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.hero-container2-1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: "Mier Book";
+    margin-right: 22px;
+    margin-top: 16px;
+    background-color: white;
+}
+
+.shop-now {
+    font-family: "Mier Book";
+    font-size: 18px;
+    margin-top: -263px;
+    color: black;
+    text-decoration: none;
+    padding: 10px 20px;
+    background-color: rgb(63, 31, 17);
+    border-radius: 5px;
+    transition: background-color 0.3s ease-in-out;
+    height: 73px;
+    width: 231px;
+    margin-left: -851px;
+}
+
+.shop_text {
+    font-family: "Mier Book";
+    font-size: 18px;
+    margin-top: 1px;
+    background-color: rgb(63, 31, 17);
+    color: rgb(255, 209, 130);
+    font-size: 30px;
+}
+
+.hero-container-item1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: "Mier Book";
+    margin-top: -497px;
+
+    margin-left: 986px;
+    height: 30px;
+    width: 30px;
+}
+
+.hero-container-item1:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease-in-out;
+}
+
+
+.hero-container-item2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: "Mier Book";
+    margin-top: -31px;
+
+    margin-left: 1258px;
+    height: 30px;
+    width: 30px;
+}
+
+.hero-container-item2:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease-in-out;
+}
+
+
+.hero-container-item3 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: "Mier Book";
+    margin-top: 232px;
+    ;
+    margin-left: 987px;
+    height: 30px;
+    width: 30px;
+
+}
+
+.hero-container-item3:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease-in-out;
+}
+
+
+.hero-container-item4 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: "Mier Book";
+    margin-top: -31px;
+    margin-left: 1254px;
+    height: 30px;
+    width: 30px;
+}
+
+.hero-container-item4:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease-in-out;
+}
+
+
+/*orignal Brand css slider*/
+.hero_s {
+
+
+    margin-top: 18px;
+}
+
+.slide-text {
+    font-family: "Mier Book";
+    font-size: 38px;
+    color: black;
+    margin-left: 4px;
+    margin-top: 233px;
+}
+
+.text-container_s {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    margin-left: 20px;
+    justify-content: space-between;
+}
+
+.view-text {
+    font-family: "Mier Book";
+    font-size: 20px;
+    color: black;
+    text-decoration: none;
+    padding: 10px 20px;
+    background-color: white;
+    border-radius: 5px;
+    transition: background-color 0.3s ease-in-out;
+    margin-right: 20px;
+    margin-top: 235px;
+}
+
+.text_imgs {
+    display: flex;
+    justify-content: center;
+    margin-top: -33px;
+    margin-left: 256px;
+    height: 30px;
+    width: 30px;
+}
+
+.slide_container {
+    width: 99%;
+    height: 103%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.gallery {
+    width: 1472px;
+    display: flex;
+    overflow-x: scroll;
+    cursor: pointer;
+    scroll-behavior: smooth;
+}
+
+.gallery div {
+    width: 60%;
+    display: grid;
+    grid-template-columns: auto auto auto;
+    grid-gap: 40px;
+    padding: 10px;
+    flex: none;
+}
+
+.gallery div img {
+    width: 100%;
+    height: 346px;
+    border-radius: 20px;
+
+
+}
+
+.gallery div img:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease-in-out;
+}
+
+.gallery::-webkit-scrollbar {
+    display: none;
+}
+ .next {
+      position: absolute;
+     top: 388%;
+      right: 20px;
+      transform: translateY(-50%);
+      background: rgba(0,0,0,0.5);
+      color: #fff;
+      border: none;
+      padding: 15px 20px;
+      cursor: pointer;
+      font-size: 24px;
+      border-radius: 50%;
+      z-index: 10;
+      transition: background 0.3s;
+    }
+
+    .next:hover { background: rgba(0,0,0,0.8); }
+
+/*Brands marquee ------------*/
+.Brands-slider {
+display: flex;
+  flex: none;
+  background: rgb(240, 233, 255);
+  margin-top: 63px;
+overflow: hidden;
+
+ 
+}
+
+.Brands-tracker {
+  display: flex;
+  flex: none;
+  background: rgb(240, 233, 255);
+  animation: 25s linear infinite scroll;
+  margin-top: -7px;
+  height: 223px;
+
+}
+
+.slide1 {
+width: 164px;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  padding: 44px;
+  border-radius: 20px;
+  background-color: white;
+  margin-top: 38px;
+  margin-left: 31px;
+}
+
+.slide1:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease-in-out;
+}
+
+.slide2 {
+width: 193px;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  padding: 44px;
+  border-radius: 20px;
+  background-color: white;
+  margin-top: 38px;
+  margin-left: 31px;
+}
+
+.slide2:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease-in-out;
+}
+
+.slide3 {
+   width: 214px;
+  height: 62px;
+    display: flex;
+    align-items: center;
+    padding: 44px;
+    border-radius: 20px;
+    background-color: white;
+    margin-top: 38px;
+    margin-left: 31px;
+}
+
+.slide3:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease-in-out;
+}
+
+.slide4 {
+  width: 214px;
+  height: 62px;
+    display: flex;
+    align-items: center;
+    padding: 44px;
+    border-radius: 20px;
+    background-color: white;
+    margin-top: 38px;
+    margin-left: 31px;
+}
+
+.slide4:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease-in-out;
+}
+
+.slide5 {
+   width: 214px;
+  height: 62px;
+    display: flex;
+    align-items: center;
+    padding: 44px;
+    border-radius: 20px;
+    background-color: white;
+    margin-top: 38px;
+    margin-left: 31px;
+    overflow: hidden;
+}
+
+.slide5:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease-in-out;
+}
+
+.slide6 {
+   
+    width: 214px;
+  height: 88px;
+  display: flex;
+    padding: 30px;
+    border-radius: 20px;
+    background-color: white;
+    margin-top: 38px;
+    margin-left: 38px;
+    width: 213px;
+}
+
+.slide6:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease-in-out;
+}
+
+.slide7 {
+  width: 214px;
+  height: 62px;
+    display: flex;
+    align-items: center;
+    padding: 44px;
+    border-radius: 20px;
+    background-color: white;
+    margin-top: 38px;
+    margin-left: 31px;
+}
+
+.slide7:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease-in-out;
+}
+
+.slide8 {
+  width: 214px;
+  height: 62px;
+    display: flex;
+    align-items: center;
+    padding: 44px;
+    border-radius: 20px;
+    background-color: white;
+    margin-top: 38px;
+    margin-left: 31px;
+}
+
+.slide8:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease-in-out;
+}
+
+.slide9 {
+width: 214px;
+  height: 62px;
+    display: flex;
+    align-items: center;
+    padding: 44px;
+    border-radius: 20px;
+    background-color: white;
+    margin-top: 38px;
+    margin-left: 31px;
+}
+
+.slide1:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease-in-out;
+}
+
+@keyframes scroll {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(calc(-250px * 9));
+    }
+}
+.slide10 {
+  width: 214px;
+  height: 62px;
+    display: flex;
+    align-items: center;
+    padding: 44px;
+    border-radius: 20px;
+    background-color: white;
+    margin-top: 38px;
+    margin-left: 31px;
+}
+
+.slide10:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease-in-out;
+}
+
+/*Product for you*/
+
+.You{
+margin-top: 47px;
+  
+}
+.s_1{
+ margin-top: 34px;
+  border-radius: 3px;
+  width: 353px;
+  height: 47px;
+  background-color: white;
+ 
+  border-radius: 8px;
+}
+.s_1 i{
+    margin-left:1px
+}
+.selection_container2{
+    display: flex;
+  flex-direction: column;
+  border: 1px solid rgb(240, 240, 240);
+}
+
+.divider_s{
+ width: 359px;
+  height: 6px;
+  margin-top: 2px;
+  background-color: azure;
+    
+}
